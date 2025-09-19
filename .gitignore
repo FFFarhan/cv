@@ -1,0 +1,19 @@
+# Ignore everything by default
+*
+
+# Then un-ignore specific files you want to track
+!.gitignore
+!metalstorm_gesture_control.py
+!game_gestures.py
+!gesture_control_launcher.py
+!custom_mapping_dialog.py
+!debug_window.py
+!custom_gestures.json
+!requirements.txt
+!README.md
+
+# Always ignore these
+__pycache__/
+*.pyc
+.env
+.vscode/
